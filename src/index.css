@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 selection:bg-indigo-500 selection:text-white;
+    -webkit-tap-highlight-color: transparent;
+    color: #f8fafc;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .glass {
+    @apply bg-white/5 border border-white/10;
+    backdrop-filter: blur(12px);
+  }
+
+  .glass-dark {
+    @apply bg-black/20 border border-white/5;
+    backdrop-filter: blur(20px);
+  }
+}
